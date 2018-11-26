@@ -67,12 +67,11 @@ Request answer is JSON format and contains the following
 ```JSON
 [
     {
-        "id": 1,
-        "nombre": "w3frzn",
-        "total_rating": 0.5,
+        "serie_id": "1",
+        "name": "sampleepisodename",
         "plot": "arthas kills all",
-        "duration": "00:00:50",
-        "release_date": "2019-05-25"
+        "rating": "5.5",
+        "release_date": "2019-5-25"
     }
 ]
 ```
