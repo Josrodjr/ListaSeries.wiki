@@ -9,7 +9,7 @@ The answer is a JSON type object and it has _token_, _username_, _user_id_ and _
 
 ## Example for a call in javascript
 
-`
+```javascript
 var details = {
     'username': 'user',
     'password': 'password'
@@ -30,7 +30,7 @@ fetch('localhost:8000/', {
   },
   body: formBody
 })
-`
+```
 
 ### It returns the values in a json, also includes the username, user_id and email for the user requested
 
