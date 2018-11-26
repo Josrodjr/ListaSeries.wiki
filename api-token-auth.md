@@ -34,7 +34,7 @@ fetch('localhost:8000/', {
 
 ### It returns the values in a json, also includes the username, user_id and email for the user requested
 
-`
+```JSON
 {
     "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6InVzZXIiLCJleHAiOjE1NDMzMjY1NjQsImVtYWlsIjoidXNlckB1c2Vycy5jb20ifQ.1_skUGFH_uNV7VbkaIZc3Q-jM4NrLmkHDgsYgPS90Q0",
     "user": {
@@ -43,4 +43,4 @@ fetch('localhost:8000/', {
         "email": "user@gmail.com"
     }
 }
-`
+```
