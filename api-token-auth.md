@@ -1,5 +1,7 @@
 # API request for the JWT token
 
+## /api-token-auth/
+
 The request type is x-www-form-urlencoded example of call shown below
 
 The params for it to work is _username_ and _password_
