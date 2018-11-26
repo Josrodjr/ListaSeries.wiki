@@ -43,16 +43,21 @@ The params for it to work is _user_id_.
 * user_id: existing user id
 
 Header should look like this
+## WORKS WITH _id_ or _user_id_ the same.
 ``` JAVASCRIPT
 var settings = {
   "async": true,
   "crossDomain": true,
-  "url": "http://localhost:8000/api/assignment/?user_id=1",
+  "url": "http://localhost:8000/api/assignment/",
   "method": "GET",
   "headers": {
-    "Authorization": "JWT eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwiZXhwIjoxNTQxNzI1MTM1LCJlbWFpbCI6ImFkbWluQGFkbWluLmNvbSJ9.-lP8oPhDpfsgWWySeLXFNd-shuwH2xzoJuk1cQoj-iQ",
+    "Authorization": "JWT eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyLCJ1c2VybmFtZSI6InVzZXIiLCJleHAiOjE1NDMzMjg3NjksImVtYWlsIjoidXNlckB1c2Vycy5jb20ifQ.AFNW58hKqG63BPPuJJRos7d4ekJ2IMReTaJdjsnUqs4",
+    "Content-Type": "application/x-www-form-urlencoded",
     "cache-control": "no-cache",
-    "Postman-Token": "ac53a6dd-1337-418c-9959-2ab9e7beeb42"
+    "Postman-Token": "fdf42d16-3a32-4426-af5b-6b9d4a349202"
+  },
+  "data": {
+    "user_id": "1"
   }
 }
 
