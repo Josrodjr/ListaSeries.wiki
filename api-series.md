@@ -5,7 +5,7 @@
 ### POST
 JWT token from registered user is required.
 The params for it to work is _nombre_, _total_rating_, _plot_, _episodes_, _seasons_ and _release_date_.
-* nombre: max length 25 chars
+* name: max length 25 chars
 * total_rating: any float type
 * plot: any length
 * episodes: any integer
@@ -31,7 +31,7 @@ var settings = {
     "seasons": "2",
     "plot": "the good ol rekt",
     "release_date": "2019-5-25",
-    "nombre": "warcraft3"
+    "name": "warcraft3"
   }
 }
 
@@ -75,7 +75,7 @@ Request answer is JSON format and contains the following
         "seasons": "2",
         "plot": "the good ol rekt",
         "release_date": "2019-5-25",
-        "nombre": "warcraft3"
+        "name": "warcraft3"
     }
 ]
 ```
@@ -115,7 +115,7 @@ Request answer is JSON format and contains the following
 [
     {
         "id": 1,
-        "nombre": "welperino the sereis",
+        "name": "welperino the sereis",
         "total_rating": 0.5,
         "plot": "welp",
         "episodes": 8,
@@ -124,7 +124,7 @@ Request answer is JSON format and contains the following
     },
     {
         "id": 2,
-        "nombre": "welperino the sereis",
+        "name": "welperino the sereis",
         "total_rating": 0.5,
         "plot": "welp",
         "episodes": 8,
@@ -133,7 +133,7 @@ Request answer is JSON format and contains the following
     },
     {
         "id": 3,
-        "nombre": "welperino the sereis 2",
+        "name": "welperino the sereis 2",
         "total_rating": 0.5,
         "plot": "welp",
         "episodes": 8,
