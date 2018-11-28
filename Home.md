@@ -8,7 +8,7 @@ Welcome to the ListaSeries wiki!
 
 3. Create Series / Peliculas
 * [Peliculas](https://github.com/Josrodjr/ListaSeries/wiki/-api-peliculas-)
-* [Series](https://github.com/Josrodjr/ListaSeries/wiki/-api-series-)
+* [Series](https://github.com/Josrodjr/ListaSeries/wiki/api-series)
 
 4. Create relations for the Series
 * [Rating](https://github.com/Josrodjr/ListaSeries/wiki/-api-rating)
